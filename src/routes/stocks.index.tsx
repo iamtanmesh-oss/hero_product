@@ -7,7 +7,7 @@ import { marketData } from "@/lib/data/provider";
 import type { Stock } from "@/lib/data/stocks";
 import { seo } from "@/lib/seo";
 
-export const Route = createFileRoute("/stocks/")({ head: () => seo("Stock Screener", "Filter and sort 20 Indian companies by valuation, returns, growth and technical indicators."), component: Screener });
+export const Route = createFileRoute("/stocks/")({ head: () => seo("Stock Screener", "Filter and sort Indian companies by valuation, returns, growth and technical indicators."), component: Screener });
 
 type K = keyof Stock;
 const COLS: [K, string][] = [["price", "CMP"], ["changePct", "Chg %"], ["marketCap", "MCap Cr"], ["pe", "P/E"], ["pb", "P/B"], ["roe", "ROE"], ["roce", "ROCE"], ["de", "D/E"], ["salesGrowth", "Sales gr."], ["profitGrowth", "Profit gr."], ["epsGrowth", "EPS gr."], ["divYield", "Div %"], ["volume", "Volume"], ["rsi", "RSI"], ["macd", "MACD"], ["high52", "52W H"], ["low52", "52W L"]];

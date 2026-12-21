@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { parseQuote } from "@/lib/data/quotes";
 import { marketData } from "@/lib/data/provider";
+import { SEEDS } from "@/lib/data/stocks";
 
 describe("Verified market quotes", () => {
   it("uses the source price, previous close and source timestamp", () => {
@@ -29,5 +30,16 @@ describe("Verified market quotes", () => {
     marketData.apply([{ symbol: "^NSEI", price: 25000, change: 250, changePct: 1.01, asOf: "2026-11-02T04:30:13.000Z" }]);
     expect(marketData.indices().find((index) => index.name === "NIFTY 50")?.value).toBe(25000);
     expect(marketData.indices().some((index) => index.name === "SENSEX")).toBe(false);
+  });
+});
+
+describe("Insurance stock coverage", () => {
+  it("includes the added listed insurers in the Insurance sector without duplicate symbols", () => {
+    const addedSymbols = ["GODIGIT", "STARHEALTH", "ICICIGI", "ICICILIFE", "CANHLIFE", "NIVABUPA"];
+    const addedStocks = SEEDS.filter((stock) => addedSymbols.includes(stock.symbol));
+
+    expect(addedStocks.map((stock) => stock.symbol)).toEqual(addedSymbols);
+    expect(addedStocks.every((stock) => stock.sector === "Insurance")).toBe(true);
+    expect(new Set(SEEDS.map((stock) => stock.symbol)).size).toBe(SEEDS.length);
   });
 });
