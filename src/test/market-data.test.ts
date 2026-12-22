@@ -40,6 +40,7 @@ describe("Insurance stock coverage", () => {
 
     expect(addedStocks.map((stock) => stock.symbol)).toEqual(addedSymbols);
     expect(addedStocks.every((stock) => stock.sector === "Insurance")).toBe(true);
+    expect(addedStocks.find((stock) => stock.symbol === "GODIGIT")?.name).toBe("Go Digit General Insurance Ltd");
     expect(new Set(SEEDS.map((stock) => stock.symbol)).size).toBe(SEEDS.length);
   });
 });

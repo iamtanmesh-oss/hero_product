@@ -163,7 +163,7 @@ export const SEEDS: StockSeed[] = [
     ["UCOBANK", "UCO Bank", "Banking", 35, "https://www.ucobank.com", "Kolkata-based public sector bank.", ["Retail", "Corporate"], 90.95],
     ["GICRE", "General Insurance Corp", "Insurance", 400, "https://www.gicre.in", "India's national reinsurer.", ["Reinsurance", "International"], 82.4],
     ["NIACL", "New India Assurance", "Insurance", 180, "https://www.newindia.co.in", "Largest general insurer in India.", ["Motor", "Health", "Fire"], 85.44],
-    ["GODIGIT", "Go Digit General Insurance", "Insurance", 248, "https://www.godigit.com", "Digital-first general insurer offering motor, health and other coverage.", ["Motor", "Health", "Travel"]],
+    ["GODIGIT", "Go Digit General Insurance Ltd", "Insurance", 248, "https://www.godigit.com", "Digital-first general insurer offering motor, health and other coverage.", ["Motor", "Health", "Travel"]],
     ["STARHEALTH", "Star Health & Allied Insurance", "Insurance", 632, "https://www.starhealth.in", "Standalone health insurer offering retail and group health coverage.", ["Health", "Personal Accident", "Overseas Travel"]],
     ["ICICIGI", "ICICI Lombard General Insurance", "Insurance", 1638, "https://www.icicilombard.com", "Private general insurer across motor, health and commercial lines.", ["Motor", "Health", "Commercial"]],
     ["ICICILIFE", "ICICI Life Insurance", "Insurance", 455, "https://www.iciciprulife.com", "Listed life insurer formerly known as ICICI Prudential Life Insurance.", ["Protection", "Savings", "Retirement"]],
